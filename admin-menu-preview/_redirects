@@ -1,0 +1,4 @@
+# /admin SPA shell. Public routes stay prerendered files (those win first).
+/admin    /admin/index.html   200
+/admin/*  /admin/index.html   200
+/*        /404.html           404
