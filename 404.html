@@ -15,8 +15,17 @@
     <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
     <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon-180.png" />
-    <script type="module" crossorigin src="/assets/index-DkozG_Ov.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B-TkCZvw.css">
+    <!-- GitHub Pages serves this file for unknown URLs. /portal-preview/ deep links load that preview's bundle; every other path, including /admin/demo/, keeps the existing one. -->
+    <script>
+      (function () {
+        var path = location.pathname || "/";
+        var portal = path === "/portal-preview" || path.indexOf("/portal-preview/") === 0;
+        var js = portal ? "/portal-preview/assets/index-OZyKh3o5.js" : "/assets/index-DkozG_Ov.js";
+        var css = portal ? "/portal-preview/assets/index-CBWu0ee1.css" : "/assets/index-B-TkCZvw.css";
+        document.write('<script type="module" crossorigin src="' + js + '"><\/script>');
+        document.write('<link rel="stylesheet" crossorigin href="' + css + '">');
+      })();
+    </script>
   
     <link rel="canonical" href="https://www.nordstarservice.de/" />
     <link rel="alternate" hreflang="de" href="https://www.nordstarservice.de/" />
